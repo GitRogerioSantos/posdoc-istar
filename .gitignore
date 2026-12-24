@@ -1,0 +1,42 @@
+# Credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dados volumosos
+dados/brutos/
+dados/processados/
+
+# Pesos e resultados de treino
+*.pt
+*.pth
+*.ckpt
+*.onnx
+modelos/resultados/
+
+# PDFs de terceiros (cópias locais para leitura)
+artigos/leituras/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Sistema e Office
+.DS_Store
+Thumbs.db
+~$*
